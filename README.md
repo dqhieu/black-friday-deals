@@ -599,6 +599,7 @@ Please follow the rules below:
 |🤑|[OpenComputer](https://opencomputer.dev/blog/black-friday-2026/)| Open-source cloud coding agent you use from Slack: give it a task, it works in its own cloud computer and opens a PR (web). | **50% OFF** Pro ($20 → $10/mo) and Max ($200 → $100/mo) plus double the work minutes, no code needed · first 50 workspaces keep it 12 months, then 3 months (Nov 27 – Nov 30)|
 
 ---
+|💸|[HOL Guard](https://hol.org/guard)| A firewall for any AI agent. It checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials (web) | **30% OFF** with code **PROTECT-YOUR-AGENT** (no end date published)|
 
 # Special Request 
 - 👉 Star this repository so it becomes trending on Black Friday! ⭐
