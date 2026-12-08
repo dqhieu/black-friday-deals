@@ -597,6 +597,9 @@ Please follow the rules below:
 |💸|[Exhibit](https://chatexhibit.me)| Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF. | **30% OFF** with code **EXHIBITBF30** (Nov 27 – Dec 1)|
 |🤑|[Staxa](https://staxa.dev/#pricing)| Hosting for SaaS with an isolated app, database, subdomain and SSL per customer (web, API). | **50% OFF** the first 3 months of Starter or Growth with code **STAXABF50** (Nov 27 – Nov 30), new subscriptions, first 100 customers|
 |🤑|[OpenComputer](https://opencomputer.dev/blog/black-friday-2026/)| Open-source cloud coding agent you use from Slack: give it a task, it works in its own cloud computer and opens a PR (web). | **50% OFF** Pro ($20 → $10/mo) and Max ($200 → $100/mo) plus double the work minutes, no code needed · first 50 workspaces keep it 12 months, then 3 months (Nov 27 – Nov 30)|
+|🤑|[Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026)| Desktop SEO audit for Mac and Windows: 99 checks, including whether AI crawlers like GPTBot can read your site, ranked into a fix plan with the markup to paste. Free version available. | **50% OFF** with code **HOLIDAY**, ends 31 Dec ($39 once on the pricing page)|
+|🤑|[Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026)| Restores, denoises and upscales old video up to 4K on your own Mac or Windows PC, offline, with a timeline editor. Free version available. | **50% OFF** with code **HOLIDAY**, ends 31 Dec ($29 once on the pricing page)|
+|🤑|[Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026)| Runs open AI models on your own Mac, so your chats and code stay on it, even offline: chat and a coding agent for your own codebase. Free to start. | **50% OFF** with code **HOLIDAY**, ends 31 Dec ($39 once on the pricing page)|
 
 ---
 
